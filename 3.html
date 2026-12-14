@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>NutriVida | Calculadora de IMC</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <main class="card card-largo">
+            <header class="clinica">
+                <div>
+                    <p class="marca">NutriVida</p>
+                    <h1>Calculadora de IMC</h1>
+                </div>
+            </header>
+            <div class="hero">
+                <div>
+                    <h2>Cuide da sua saúde, um passo de cada vez</h2>
+                    <p>Acompanhar o peso e manter hábitos saudáveis pode ajudar a perceber mudanças no seu bem-estar. O IMC é uma medida inicial e deve ser interpretado junto com uma avaliação profissional.</p>
+                </div>
+                <img src="nutricao.svg" alt="Ilustração de alimentos saudáveis em um prato">
+            </div>
+            <h2>Calcule seu IMC</h2>
+            <form action="3.php" method="post">
+                <label for="nome">Nome da pessoa</label>
+                <input id="nome" name="nome" type="text" maxlength="100" required>
+                <label for="peso">Peso (kg)</label>
+                <input id="peso" name="peso" type="number" min="0.01" step="0.01" required>
+                <label for="altura">Altura (m)</label>
+                <input id="altura" name="altura" type="number" min="0.01" step="0.01" required>
+                <button>Calcular IMC</button>
+            </form>
+            <footer>
+                <h2>Quer cuidar melhor da sua saúde?</h2>
+                <p>Agende uma consulta com nossa nutricionista!</p>
+                <a class="botao" href="mailto:contato@nutrivida.com.br?subject=Agendar%20consulta">Agendar consulta</a>
+            </footer>
+            <nav>
+                <a href="2.html">← Estacionamento</a>
+            </nav>
+        </main>
+    </body>
+</html>

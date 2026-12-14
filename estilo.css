@@ -1,0 +1,166 @@
+:root {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #24372c;
+    background: #e7f5ea;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 32px 16px;
+}
+
+.card {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 32px;
+    border-radius: 20px;
+    box-shadow: 0 12px 36px #1c513017;
+}
+
+.card-largo {
+    max-width: 850px;
+}
+
+h1 {
+    font-size: 2rem;
+    margin: 8px 0 16px;
+}
+
+h2 {
+    font-size: 1.3rem;
+}
+
+.marca {
+    color: #29734b;
+    font-weight: 700;
+    margin: 0;
+}
+
+.clinica {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 24px;
+    align-items: center;
+    background: #f3faf2;
+    padding: 24px;
+    margin: 24px 0;
+    border-radius: 16px;
+}
+
+.hero img {
+    width: 100%;
+    border-radius: 14px;
+}
+
+form {
+    display: grid;
+    gap: 10px;
+    margin-top: 24px;
+}
+
+label {
+    font-weight: 700;
+    margin-top: 8px;
+}
+
+input, select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #acc7b1;
+    border-radius: 8px;
+    font: inherit;
+    background: white;
+}
+
+button, .botao {
+    display: inline-block;
+    border: 0;
+    border-radius: 9px;
+    background: #287448;
+    color: white;
+    padding: 14px 20px;
+    font: inherit;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    text-align: center;
+}
+
+button {
+    margin-top: 12px;
+}
+
+button:hover, .botao:hover {
+    background: #195a36;
+}
+
+.resultado {
+    padding: 22px;
+    margin: 24px 0;
+    border-left: 5px solid #287448;
+    border-radius: 10px;
+    background: #edf8ee;
+}
+
+.resultado p {
+    margin: 10px 0;
+}
+
+.total {
+    font-size: 1.35rem;
+    font-weight: 700;
+}
+
+.erro {
+    padding: 16px;
+    background: #fff1ef;
+    color: #9c3027;
+    border-radius: 8px;
+}
+
+.voltar, nav a {
+    display: inline-block;
+    margin-top: 16px;
+    color: #216641;
+    font-weight: 700;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+footer {
+    margin-top: 32px;
+    padding: 24px;
+    background: #e7f5ea;
+    border-radius: 14px;
+    text-align: center;
+}
+
+@media (max-width: 620px) {
+    .card {
+        padding: 22px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .hero img {
+        max-height: 210px;
+        object-fit: cover;
+    }
+}
